@@ -40,4 +40,4 @@ The model is **trained with unlabeled data**. What this means is that it is **no
 
 _____
 ## Up Next
-
+### [Common Machine Learning Classification Algorithms](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms)
