@@ -3,8 +3,8 @@
 
 <img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Diagram.PNG" width="500">
 
- ### 1. [Model Creation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-creation)
- ### 2. [Model Compilation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-compilation) 
+ ### 1. [Creation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-creation)
+ ### 2. [Compilation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-compilation) 
  ### 3. [Training](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#training)
  ### 4. [Evaluation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#evaluation)
 
