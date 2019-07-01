@@ -16,6 +16,6 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 * ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
 * ### [TensorFlow and Keras Quick Overview](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/TensorFlow-and-Keras)
 * ### [Using the Keras Sequential Model](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model) **(Python code with explanation)**
-* ### Glossary
+* ### [Glossary](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Glossary)
 
 #### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
