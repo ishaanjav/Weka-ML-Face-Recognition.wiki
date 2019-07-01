@@ -7,8 +7,11 @@
  ### 2. [Model Compilation]() 
  ### 3. [Training]()
  ### 4. [Evaluation]()
+
 <br>
+
 ## Model Creation
+
 **First, the model must be created by instantiating an object of the Sequential model through its default constructor:** `model = Sequential()`. In the creation process, the density of the model and type of activation function for each layer is defined.
 
 **Sample Code:**
