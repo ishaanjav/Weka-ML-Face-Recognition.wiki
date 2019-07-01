@@ -34,5 +34,14 @@ ____
      - *Number of Hyperparameters:** Linear(0) < RBF(2) < Poly(3)
 
 _____
+## Decision Trees
+**Flowchart-like tree structure that branches to illustrate outcomes for different decisions.**
+ - **Pros:** Easy to understand. Time Complexity: O(n) where n is depth.
+ - **Cons:** Unstable with low variance in the data. 
+ - **Metrics for Splitting the Tree:**
+   - **Gini -** Measures the probability of a random sample being classified incorrectly. 
+   - **Entropy -** Splits the tree based on the information gain.
+
+_____
 ## Up Next
 ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
