@@ -70,8 +70,6 @@ _____
    - **Multinomial -** Used for classifying multiple classes.
    = **Bernoulli -** Assumes that all features have binary values.
 
-
-
 _____
 ## Up Next
 ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
