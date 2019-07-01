@@ -42,8 +42,10 @@ _____
  - **Metrics for Splitting the Tree:**
    - **Gini -** Measures the probability of a random sample being classified incorrectly. 
    - **Entropy -** Splits the tree based on the information gain.
+<div align="center">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/DT.PNG" align ="center" width="500"></div>
 
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/DT.PNG" align ="center" width="420">
+
 _____
 ## Up Next
 ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
