@@ -1,6 +1,6 @@
-<img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Diagram.PNG" width="400">
-
 *(With some code and Explanations)*
+
+<img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Diagram.PNG" width="500">
 
 # Steps for training and testing a basic neural network:
  ### 1. [Model Creation]()
@@ -82,5 +82,7 @@ Finally, the model has been successfully trained on the data. It is now time to 
     #Print the accuracy of the model on the testing data.
     print("\n%s: %.2f%%" % (model.metrics_names[1], scores[1]*100))
 
-
-
+_____
+## Up Next
+### [Using the Keras Sequential Model (with code)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model)
+#### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
