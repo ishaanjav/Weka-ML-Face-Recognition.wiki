@@ -1,4 +1,5 @@
 # The Different Branches
+**[Very Useful Diagram]()**
 ## Supervised Learning:
 The model is **trained with label data**. This means that in addition to receiving features/attributes from the data, the model **also receives the expected output**. Then, when given new data the model can output its prediction. 
 - **Branches:** 
