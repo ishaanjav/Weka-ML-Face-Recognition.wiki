@@ -14,7 +14,6 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 * ### [Branches of Machine Learning](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Branches-of-Machine-Learning)
 * ### [Common ML Algorithms](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms)
 * ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
-* ### Algorithms vs Neural networks
 * ### TensorFlow and Keras Quick Overview
 * ### Using the Keras Sequential Model **(Python code with explanation)**
 * ### Glossary
