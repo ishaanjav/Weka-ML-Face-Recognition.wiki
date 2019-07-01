@@ -3,10 +3,10 @@
 
 <img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Diagram.PNG" width="500">
 
- ### 1. [Model Creation]()
- ### 2. [Model Compilation]() 
- ### 3. [Training]()
- ### 4. [Evaluation]()
+ ### 1. [Model Creation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-creation)
+ ### 2. [Model Compilation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-compilation) 
+ ### 3. [Training](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#training)
+ ### 4. [Evaluation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#evaluation)
 
 <br>
 
@@ -60,6 +60,8 @@ The importance of the learning rate in gradient descent is that it determines ho
  
 <br><br>
 **The optimal learning rate is one which is not too high or too low.** It should be able to minimize the loss faster than a slower learning rate, but not be so fast that it cannot efficiently minimize the loss:
+
+<br><br>
 
 _____
 ## Training
