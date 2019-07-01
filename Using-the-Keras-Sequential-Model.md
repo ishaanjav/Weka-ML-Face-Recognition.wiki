@@ -1,7 +1,7 @@
 *(With some code and Explanations)*
 # Steps for training and testing a basic neural network:
 
-<img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Parts.PNG" width="530">
+<img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Parts.PNG" width="510">
 
  ### 1. [Creation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-creation)
  ### 2. [Compilation](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model#model-compilation) 
