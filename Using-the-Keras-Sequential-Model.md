@@ -42,9 +42,9 @@ _____
  - **Gradient Descent:** Gradient descent is a popular optimization method that can be used for every type of neural network. **It is an optimization algorithm used while training a model and it tweaks its parameters repeatedly to minimize the given loss function to its local minima.** It can be thought of as the process of climbing down to the bottom of the valley (which represents minimizing the loss). The diagram below represents the gradient and the local minima. 
 
 ### Importance of Learning Rate in Gradient Descent
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Big%20Learning%20Rate.PNG" align="left" width = "100">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Big%20Learning%20Rate.PNG" align="left" width = "160">
 
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Small%20Learning%20Rate.PNG" align="right" width = "100">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Small%20Learning%20Rate.PNG" align="right" width = "160">
 
 The importance of the learning rate in gradient descent is that it determines how big the “steps” are to reaching the minima. **In order for gradient descent to reach the minima, it is imperative to find the right learning rate.** 
  - If the learning rate is too high, then the descent may bounce off the other sides of the convex gradient. 
