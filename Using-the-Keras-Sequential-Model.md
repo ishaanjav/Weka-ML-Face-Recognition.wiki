@@ -53,7 +53,7 @@ The importance of the learning rate in gradient descent is that it determines ho
 
 <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Learning%20Rate%20Graph.PNG" align="left" width = "250">
  
-
+<br><br>
 **The optimal learning rate is one which is not too high or too low.** It should be able to minimize the loss faster than a slower learning rate, but not be so fast that it cannot efficiently minimize the loss:
 
 
