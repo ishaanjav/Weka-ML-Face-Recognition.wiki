@@ -1,1 +1,31 @@
 ## Important Terms to Know
+- **Underfitting** - The model is too simple and makes too many assumptions about the data and cannot find the underlying trend. High variance, low bias.
+- **Overfitting** - The model is trained too well on the data and “memorizes” it. Therefore, it captures the noise in the dataset, making it less accurate. Low bias, high variance.
+- **Generalization** - Refers to an algorithm’s ability to be effective across a range of inputs.   
+- **Bias** - Difference between the expected output and the average prediction of the model.
+- **Variance** - The amount by which the model’s predictions for a data point vary.
+- **Parameters** - Parameters are the data values that are being given to the model to train on.
+- **Hyperparameters** - Hyperparameters are the features of a model that can be tuned to provide optimal results.
+- *Supervised Learning:** The model is trained with label data. This means that in addition to receiving features/attributes from the data, the model also receives the expected output. Then, when given new data the model can output its prediction.
+- **Classification:** *Type of Supervised Learning.* Given data with labels of the class, the model trains to classify new data. The outputs are discrete values.
+- **Regression:** *Type of Supervised Learning.* The model is given data with the expected outputs and trains on the data to predict output for new data. The outputs are continuous values.
+- **Unsupervised Learning:** The model is trained with unlabeled data. What this means is that it is not told the class of the data or the expected values. It has to determine on its own what to output.
+- **Clustering:** The model discovers inherent groupings in the data on its own.
+- **Association:** The model discovers rules that describe large portions of data, such as people that buy X also tend to buy Y.
+- **Reinforcement Learning:** Aims at using observations from training to maximize the reward while minimizing the risk. The model learns from its experiences to explore a full range of possible states that it uses to make optimal decisions.
+- **Margin:** Maximum possible perpendicular distance in a support vector classifier hyperplane between the nearest points from two different classes.
+- **Support Vectors:** Refers to the data points from each class that are nearest to each other.
+- **Naive Bayes:** It is a classifier based on Bayes’ theorem and classifies values independently of other values. It uses probability to predict a class.
+- **Support Vector Classifier:** Finds a hyperplane that separates the classes with the maximum possible perpendicular distance between the nearest points from each class. This distance is called the margin and the nearest points are called support vectors.
+- **K Nearest Neighbors:** Calculates the Euclidean distance between a point of data and the k nearest points of pre-classified data. It classifies the new point as the class of the majority of its neighbors.
+- **Decision Trees:** Flowchart-like tree structure that branches to illustrate outcomes for different decisions.
+- **Logistic Regression:** Uses the logit function, also called sigmoid function, to calculate probabilities in order to make predictions.
+- **Neural Network:** Artificial Neural Networks (ANNs) are a type of machine learning model loosely inspired by the biological structure of the brain. They are used in machine learning to be trained on data in order to analyze new data.
+- **Principle Component Analysis (PCA):** A method that reduces the dimensionality of a data set consisting of many attributes whilst retaining the variation in the dataset. This method is used to limit a dataset to only a few features for training.
+- **Density:** The density is the number of layers in a model.
+- **
+- **
+- **
+- **
+
+
