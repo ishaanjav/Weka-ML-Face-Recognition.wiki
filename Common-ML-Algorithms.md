@@ -61,8 +61,7 @@ _____
 ## Naive Bayes
 **It is a classifier based on Bayes’ theorem and classifies values independently of other values. It uses probability to predict a class.**
 
-<div align="center">
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/NB.PNG" align ="center" width="400"></div>
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/NB.PNG" align ="right" width="400">
 
  - **Pros:** Easy and fast prediction of classes. 
  - **Cons:** Unable to make predictions for a class that was not observed in the training set. Makes an assumption that data values are mutually exclusive.
