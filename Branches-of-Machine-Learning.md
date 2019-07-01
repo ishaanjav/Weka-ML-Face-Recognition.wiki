@@ -6,12 +6,12 @@ The model is **trained with label data**. This means that in addition to receivi
     - **Classification:** Given data with labels of the class, the model trains to classify new data. The outputs are discrete values. 
         - **Examples:** Given 5 pictures of 5 students each along with their name, classify a new picture of a student. 
         - **Common Algorithms:**
-            - [K Nearest Neighbors (KNN)]() 
-            - [Naive Bayes (NB)]() 
-            - [Support Vector Classifier (SVC)]() 
-            - [Decision Trees (DT)]() 
-            - [Random Forests]() 
-            - [Logistic Regression (aka Logit Function/Sigmoid)]()
+            - [K Nearest Neighbors (KNN)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#k-nearest-neighbors) 
+            - [Naive Bayes (NB)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#naive-bayes) 
+            - [Support Vector Classifier (SVC)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#support-vector-classifier-svc) 
+            - [Decision Trees (DT)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#decision-trees) 
+            - Random Forests
+            - [Logistic Regression (aka Logit Function/Sigmoid)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#logistic-regression)
 
     - **Regression:** The model is given data with the expected outputs and trains on the data to predict output for new data. The outputs are continuous values. 
         - **Examples:** Given data of bitcoin market share, trade volume, etc… and price, predict the price for new data. 
