@@ -5,7 +5,11 @@
 
 Otherwise, you can read the same information here in the wiki, **but it won't look as good as in the [Google Doc.](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing)**
 
+
 # Table of Contents
+<img align = "right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Image.jpg" width="350">
+
+
 * ###  [Machine Learning Introduction][home]
 * ### [Branches of Machine Learning][techdocs]
 * ### [ML Algorithms][usermanual]
@@ -14,6 +18,4 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 * ### TensorFlow and Keras Quick Overview
 * ### Using the Keras Sequential Model **(Python code with explanation)**
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+##### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
