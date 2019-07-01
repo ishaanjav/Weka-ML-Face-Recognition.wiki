@@ -32,7 +32,7 @@ ____
      - **Fitting Ability:** Linear < Poly < RBF
      - **Overfitting Risk:** Linear < Poly < RBF
      - **Underfitting Risk:** RBF < Poly < Linear
-     - *Number of Hyperparameters:** Linear(0) < RBF(2) < Poly(3)
+     - **Number of Hyperparameters:** Linear(0) < RBF(2) < Poly(3)
 
 _____
 ## Decision Trees
@@ -43,6 +43,7 @@ _____
    - **Gini -** Measures the probability of a random sample being classified incorrectly. 
    - **Entropy -** Splits the tree based on the information gain.
 
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/DT.PNG" align ="center" width="420">
 _____
 ## Up Next
 ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
