@@ -1,6 +1,6 @@
 # An Introduction
 ## What is Machine Learning?
-**Machine learning is a branch of Artificial Intelligence (AI) that is the study of algorithms and models that train on data sets to improve their performance in predicting values for new data.** Machine learning can be implemented through algorithms and neural networks, both of which can be used for [**supervised and unsupervised learning**]().
+**Machine learning is a branch of Artificial Intelligence (AI) that is the study of algorithms and models that train on data sets to improve their performance in predicting values for new data.** Machine learning can be implemented through algorithms and neural networks, both of which can be used for [**supervised and unsupervised learning**](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Branches-of-Machine-Learning).
 
 _____
 ## General Terminology
@@ -14,4 +14,5 @@ _____
 
 _____
 ## Up Next
+### [Branches of Machine Learning](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Branches-of-Machine-Learning)
 
