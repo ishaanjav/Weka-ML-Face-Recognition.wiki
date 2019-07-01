@@ -18,5 +18,5 @@ _____
 
 _____
 ## Up Next
-###[TensorFlow and Keras Quick Overview](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/TensorFlow-and-Keras)
+### [TensorFlow and Keras Quick Overview](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/TensorFlow-and-Keras)
 #### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
