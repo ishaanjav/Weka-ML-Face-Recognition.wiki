@@ -18,4 +18,5 @@
  - **Density** - The density is the number of layers in a model.
  - **Activation:** The activation parameter in the Dense() specifies how input from one layer will be processed to give output to the next layer which will then be received as input. 
    - **Examples:** *Common examples of activation functions are -*
-     <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Activation%20Functions.PNG" width="600">
+     <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Activation%20Functions.PNG" width="700">
+   - Hi
