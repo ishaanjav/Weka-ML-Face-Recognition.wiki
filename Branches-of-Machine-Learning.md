@@ -1,6 +1,6 @@
 # The Different Branches
 
-<a href="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Branches.png" target="_blank"><b>Very Useful Diagram</b></a>
+<a href="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Branches.png" target="_blank">Very Useful Diagram</a>
 
 **[Very Useful Diagram](https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Branches.png)**
 ## Supervised Learning:
