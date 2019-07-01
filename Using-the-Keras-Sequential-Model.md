@@ -19,4 +19,5 @@
  - **Activation:** The activation parameter in the Dense() specifies how input from one layer will be processed to give output to the next layer which will then be received as input. 
    - **Examples:** *Common examples of activation functions are -*
      <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Activation%20Functions.PNG" width="700">
-   - Hi
+ - **Vanishing Gradient Problem: ** Gradient-based activation function methods understand the values of parameters by “learning” how a change in the parameters’ values can affect the neural network’s output. However, if the change in the parameters’ values is very insignificant, then the neural network can’t understand the parameter’s effectively. This is known as the **Vanishing Gradient Problem.** 
+   - Cause - The cause of this problem is due to the choice of the activation functions. Activation functions such as tanh and sigmoid can be considered to “squash” their input into a very limited range when compared to activation functions like ReLU, (the graphs are shown above). While sigmoid has a range of 0 to 1and tanh has a range of -1 to 1, ReLU’s range is from 0 to infinity because it maps x to max(0,x).
