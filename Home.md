@@ -10,9 +10,9 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 <img align = "right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Image.jpg" width="350">
 
 
-* ###  Machine Learning Introduction
-* ### Branches of Machine Learning
-* ### ML Algorithms
+* ###  [Machine Learning Introduction](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Machine-Learning-Introduction)
+* ### [Branches of Machine Learning](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Branches-of-Machine-Learning)
+* ### [Common ML Algorithms](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms)
 * ### Neural Networks
 * ### Algorithms vs Neural networks
 * ### TensorFlow and Keras Quick Overview
