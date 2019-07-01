@@ -10,9 +10,9 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 <img align = "right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Image.jpg" width="350">
 
 
-* ###  [Machine Learning Introduction][home]
-* ### [Branches of Machine Learning][techdocs]
-* ### [ML Algorithms][usermanual]
+* ###  Machine Learning Introduction
+* ### Branches of Machine Learning
+* ### ML Algorithms
 * ### Neural Networks
 * ### Algorithms vs Neural networks
 * ### TensorFlow and Keras Quick Overview
