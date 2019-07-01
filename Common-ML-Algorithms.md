@@ -16,12 +16,13 @@ _____
  - **Cons:** Very sensitive to outliers. Sensitive to an imbalance in the number of data points per class. 
 
 ____
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/SVC.PNG" align ="right" width="400">
-
 ## Support Vector Classifier (SVC)
 **Finds a hyperplane that separates the classes with the maximum possible perpendicular distance between the nearest points from each class. *This distance is called the margin and the nearest points are called support vectors.***
  - **Pros:** It has a hyperparameter for regularization that helps with avoiding overfitting.  
  - **Cons:** Have to find the right hyperparameters such as the kernel type.
+
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/SVC.PNG" align ="right" width="500">
+
  - **Kernel Types:** Kernels define the shape of the hyperplane.
      - **Linear:** The hyperplane is linear.
      - **Poly:** The hyperplane is in the shape of a polynomial figure.
