@@ -58,10 +58,10 @@ _____
 <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Logit.PNG" align ="center" width="500"></div>
 
 _____
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/NB.PNG" align ="right" width="400">
+
 ## Naive Bayes
 **It is a classifier based on Bayes’ theorem and classifies values independently of other values. It uses probability to predict a class.**
-
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/NB.PNG" align ="right" width="400">
 
  - **Pros:** Easy and fast prediction of classes. 
  - **Cons:** Unable to make predictions for a class that was not observed in the training set. Makes an assumption that data values are mutually exclusive.
