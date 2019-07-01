@@ -75,3 +75,4 @@ _____
 _____
 ## Up Next
 ### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
+#### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
