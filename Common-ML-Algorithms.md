@@ -45,6 +45,17 @@ _____
 <div align="center">
 <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/DT.PNG" align ="center" width="500"></div>
 
+_____
+## Logistic Regression
+**Uses the logit function, also called sigmoid function, to calculate probabilities in order to make predictions.**
+ - **Pros:** Easy and fast prediction of classes. 
+ - **Cons:** Probability for predicting classes - may not work efficiently for multiple classes.
+ - **Types:**
+   - **Binary Logistic Regression: -** Two classes, hence binary. 
+   - **Multinomial Logistic Regression: -** Used for classifying multiple classes.
+
+<div align="center">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Logit.PNG" align ="center" width="500"></div>
 
 _____
 ## Up Next
