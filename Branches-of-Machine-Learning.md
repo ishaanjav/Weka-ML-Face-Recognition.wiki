@@ -1,4 +1,7 @@
 # The Different Branches
+
+<a href="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Branches.png" target="_blank"><b>Very Useful Diagram</b></a>
+
 **[Very Useful Diagram](https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Machine%20Learning%20Branches.png)**
 ## Supervised Learning:
 The model is **trained with label data**. This means that in addition to receiving features/attributes from the data, the model **also receives the expected output**. Then, when given new data the model can output its prediction. 
