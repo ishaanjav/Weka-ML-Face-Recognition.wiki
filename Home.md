@@ -17,5 +17,6 @@ Otherwise, you can read the same information here in the wiki, **but it won't lo
 * ### Algorithms vs Neural networks
 * ### TensorFlow and Keras Quick Overview
 * ### Using the Keras Sequential Model **(Python code with explanation)**
+* ### Glossary
 
 #### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
