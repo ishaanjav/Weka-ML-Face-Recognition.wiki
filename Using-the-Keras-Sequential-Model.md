@@ -1,3 +1,5 @@
+<img align="right" src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Neural%20Network%20Diagram.PNG" width="400">
+
 *(With some code and Explanations)*
 
 # Steps for training and testing a basic neural network:
@@ -56,7 +58,29 @@ The importance of the learning rate in gradient descent is that it determines ho
 <br><br>
 **The optimal learning rate is one which is not too high or too low.** It should be able to minimize the loss faster than a slower learning rate, but not be so fast that it cannot efficiently minimize the loss:
 
+_____
+## Training
+Now that the model has been created, with its multiple layers, and compiled, with the optimizer and loss function, it is time to train the model on the dataset. *The code below just represents an example of how to train the model.*
+ 
+**Sample Code:**
 
+    #The fit method is used to train the model on the data. X_train contains the data values while y_train contains the expected outputs.		
+    model.fit(X_train, y_train, epochs = 2500, batch_size = 10, class_weight = None)
+
+ - **Epochs:** The epoch is the **number of iterations** of the dataset that the neural network will train on. The goal of multiple epochs is to minimize the loss of the model. 
+ - **Batch Size:** The batch size is the **number of samples per gradient update**. It specifies how many rows to train the model on at a time. A batch size of 1 leads to what is known as stochastic gradient descent.
+ - **Class Weight:** Optional dictionary mapping indices (integers) to a weight (floats) used for **weighting the loss function** during training. It can be useful for telling the model to “pay more attention” to certain attributes by giving them a higher weight.
+
+_____
+## Evaluation
+Finally, the model has been successfully trained on the data. It is now time to feed the model data to test on. In this process, the model does not learn from the testing data, it simply **makes predictions and calculates its testing accuracy** by dividing the number of correctly classified instances by the number of instances. 
+
+**Sample Code:**
+    #The evaluate method is use for the model to evaluate itself on the testing data.
+    scores = model.evaluate(X_test, y_test)
+
+    #Print the accuracy of the model on the testing data.
+    print("\n%s: %.2f%%" % (model.metrics_names[1], scores[1]*100))
 
 
 
