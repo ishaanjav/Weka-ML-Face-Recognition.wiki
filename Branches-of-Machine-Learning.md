@@ -1,27 +1,26 @@
 # The Different Branches
 ## Supervised Learning: 
-    - The model is trained with label data. This means that in addition to receiving features/attributes from the data, the model also receives the expected output. Then, when given new data the model can output its prediction. 
-    - Branches: 
-        - Classification: Given data with labels of the class, the model trains to classify new data. The outputs are discrete values. 
-            - Examples: Given 5 pictures of 5 students each along with their name, classify a new picture of a student. 
-            - Common Algorithms: 
-                - K Nearest Neighbors (KNN) 
-                - Naive Bayes (NB) 
-                - Support Vector Classifier (SVC) 
-                - Decision Trees (DT) 
-                - Random Forests 
-                - Logistic Regression 
+The model is **trained with label data**. This means that in addition to receiving features/attributes from the data, the model **also receives the expected output**. Then, when given new data the model can output its prediction. 
+- **Branches:** 
+    - **Classification:** Given data with labels of the class, the model trains to classify new data. The outputs are discrete values. 
+        - **Examples:** Given 5 pictures of 5 students each along with their name, classify a new picture of a student. 
+        - **Common Algorithms:**
+            - [K Nearest Neighbors (KNN)]() 
+            - [Naive Bayes (NB)]() 
+            - [Support Vector Classifier (SVC)]() 
+            - [Decision Trees (DT)]() 
+            - [Random Forests]() 
+            - [Logistic Regression (aka Logit Function/Sigmoid)]()
 
-        - Regression: The model is given data with the expected outputs and trains on the data to predict output for new data. The outputs are continuous values. 
-            - Examples: Given data of bitcoin market share, trade volume, etc… and price, predict the price for new data. 
-            - Common Algorithms: 
-                - Linear Regression 
-                - Logistic Regression 
-                - Polynomial Regression 
-                - Support Vector Regression (SVR) 
-                - K Nearest Neighbors Regression (KNNR) 
+    - **Regression:** The model is given data with the expected outputs and trains on the data to predict output for new data. The outputs are continuous values. 
+        - **Examples:** Given data of bitcoin market share, trade volume, etc… and price, predict the price for new data. 
+        - **Common Algorithms:** 
+            - Linear Regression 
+            - Polynomial Regression 
+            - Support Vector Regression (SVR) 
+            - K Nearest Neighbors Regression (KNNR) 
 
-    - Purpose: Supervised learning is used for training a model on data that contains the target values of the attributes. It can be used for predicting house price values given relevant data or for classifying plants. 
+- Purpose: Supervised learning is used for training a model on data that contains the target values of the attributes. It can be used for predicting house price values given relevant data or for classifying plants. 
 
 ## Unsupervised Learning: 
     - The model is trained with unlabeled data. What this means is that it is not told the class of the data or the expected values. It has to determine on its own what to output. 
