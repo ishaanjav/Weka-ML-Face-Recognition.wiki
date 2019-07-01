@@ -38,9 +38,7 @@ _____
    - **Examples:** Adam, Adagrad, RMSProp.
    - **Learning Rate:** One of the parameters that can be passed into the optimizer method is the learning rate of the model. *The learning rate specifies how quickly a model is going to update its weights when given new data.*
  - **Loss Function:** While going through iterations of data (aka epochs), the model also works on reducing its loss. There are many ways in which it can calculate its loss for minimizing, one of which is Mean Squared Error (MSE). Some others include Root Mean Squared Error (RMSE) and Mean Absolute Error (MEA).
-
  <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Gradient%20Descent.PNG" align="right" width="400">`
-
  - **Gradient Descent:** Gradient descent is a popular optimization method that can be used for every type of neural network. **It is an optimization algorithm used while training a model and it tweaks its parameters repeatedly to minimize the given loss function to its local minima.** It can be thought of as the process of climbing down to the bottom of the valley (which represents minimizing the loss). The diagram below represents the gradient and the local minima. 
 
 
