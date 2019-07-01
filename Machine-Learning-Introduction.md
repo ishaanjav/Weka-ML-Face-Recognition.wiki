@@ -16,3 +16,4 @@ _____
 ## Up Next
 ### [Branches of Machine Learning](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Branches-of-Machine-Learning)
 
+#### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
