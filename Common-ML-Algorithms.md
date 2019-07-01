@@ -51,11 +51,27 @@ _____
  - **Pros:** Easy and fast prediction of classes. 
  - **Cons:** Probability for predicting classes - may not work efficiently for multiple classes.
  - **Types:**
-   - **Binary Logistic Regression: -** Two classes, hence binary. 
-   - **Multinomial Logistic Regression: -** Used for classifying multiple classes.
+   - **Binary Logistic Regression -** Two classes, hence binary. 
+   - **Multinomial Logistic Regression -** Used for classifying multiple classes.
 
 <div align="center">
 <img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Logit.PNG" align ="center" width="500"></div>
+
+_____
+## Naive Bayes
+**It is a classifier based on Bayes’ theorem and classifies values independently of other values. It uses probability to predict a class.**
+
+<div align="center">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/NB.PNG" align ="center" width="400"></div>
+
+ - **Pros:** Easy and fast prediction of classes. 
+ - **Cons:** Unable to make predictions for a class that was not observed in the training set. Makes an assumption that data values are mutually exclusive.
+ - **Types:**
+   - **Gaussian Naive Bayes -** Two classes, hence binary. 
+   - **Multinomial -** Used for classifying multiple classes.
+   = **Bernoulli -** Assumes that all features have binary values.
+
+
 
 _____
 ## Up Next
