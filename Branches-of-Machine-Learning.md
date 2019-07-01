@@ -3,7 +3,7 @@
 ## Supervised Learning:
 The model is **trained with label data**. This means that in addition to receiving features/attributes from the data, the model **also receives the expected output**. Then, when given new data the model can output its prediction. 
 - **Branches:** 
-    - **Classification:** Given data with labels of the class, the model trains to classify new data. The outputs are discrete values. 
+    - **Classification:** Given data with labels of the class, the model trains to classify new data. ***The outputs are discrete values.*** 
         - **Examples:** Given 5 pictures of 5 students each along with their name, classify a new picture of a student. 
         - **Common Algorithms:**
             - [K Nearest Neighbors (KNN)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#k-nearest-neighbors) 
@@ -13,7 +13,7 @@ The model is **trained with label data**. This means that in addition to receivi
             - Random Forests
             - [Logistic Regression (aka Logit Function/Sigmoid)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Common-ML-Algorithms#logistic-regression)
 
-    - **Regression:** The model is given data with the expected outputs and trains on the data to predict output for new data. The outputs are continuous values. 
+    - **Regression:** The model is given data with the expected outputs and trains on the data to predict output for new data. ***The outputs are continuous values.***
         - **Examples:** Given data of bitcoin market share, trade volume, etc… and price, predict the price for new data. 
         - **Common Algorithms:** 
             - Linear Regression 
