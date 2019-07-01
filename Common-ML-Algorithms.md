@@ -21,7 +21,7 @@ ____
  - **Pros:** It has a hyperparameter for regularization that helps with avoiding overfitting.  
  - **Cons:** Have to find the right hyperparameters such as the kernel type.
 
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/SVC.PNG" align ="right" width="390">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/SVC.PNG" align ="right" width="420">
 
  - **Kernel Types:** Kernels define the shape of the hyperplane.
      - **Linear:** The hyperplane is linear.
