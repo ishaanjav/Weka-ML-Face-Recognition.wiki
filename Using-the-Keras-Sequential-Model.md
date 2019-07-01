@@ -89,5 +89,5 @@ Finally, the model has been successfully trained on the data. It is now time to 
 
 _____
 ## Up Next
-### [Using the Keras Sequential Model (with code)](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Using-the-Keras-Sequential-Model)
+### [Glossary](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Glossary)
 #### Check out the [Google Doc](https://docs.google.com/document/d/1MPb9NvLHH7HILxdQKbFph6x14ld89SYwnsY7pTAi75U/edit?usp=sharing) for better formatting, colors, images, diagrams, and more.
