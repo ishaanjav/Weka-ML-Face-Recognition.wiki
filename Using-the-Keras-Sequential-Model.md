@@ -50,11 +50,13 @@ The importance of the learning rate in gradient descent is that it determines ho
  - If the learning rate is too high, then the descent may bounce off the other sides of the convex gradient. 
  - If it’s too low it may take too much time to reach the minima.
 
+<div align="left">
+<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Learning%20Rate%20Graph.PNG" align="center" width = "250">
+</div> 
+
 **The optimal learning rate is one which is not too high or too low.** It should be able to minimize the loss faster than a slower learning rate, but not be so fast that it cannot efficiently minimize the loss:
 
-<div align="center">
-<img src="https://github.com/ishaanjav/Images-for-my-Other-Repostiories/blob/master/Weka%20ML%20Wiki/Learning%20Rate%20Graph.PNG" align="center" width = "400">
-</div>
+
 
 
 
