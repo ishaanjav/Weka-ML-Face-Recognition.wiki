@@ -34,4 +34,5 @@ ____
      - *Number of Hyperparameters:** Linear(0) < RBF(2) < Poly(3)
 
 _____
-## [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
+## Up Next
+### [Neural Networks](https://github.com/ishaanjav/Weka-ML-Face-Recognition/wiki/Neural-Networks)
